@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Yanawut Marnputeh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Krub:wght@300;400;600&family=Mitr:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #003366;
+            --secondary-color: #00a8ff;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Krub', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 51, 102, 0.8), rgba(0, 51, 102, 0.8)), 
+                        url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-family: 'Mitr', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+        }
+
+        /* Content Sections */
+        .container {
+            max-width: 800px;
+            margin: -50px auto 50px;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-family: 'Mitr', sans-serif;
+            color: var(--primary-color);
+            border-left: 5px solid var(--secondary-color);
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* About Section */
+        .highlight {
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+
+        /* Skills/Football Section */
+        .skill-tag {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+
+        .contact-info a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            section { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ญาณวุติ หมานปุเต๊ะ</h1>
+        <p>นักเรียนชั้นมัธยมศึกษาปีที่ 3</p>
+        <p style="margin-top: 5px; opacity: 0.9;">แผนการเรียนที่สนใจ: <span style="color: #00d2ff;">วิทย์-คณิต</span></p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>แนะนำตัว</h2>
+            <p>สวัสดีครับ ผมเป็นนักเรียนจาก <span class="highlight">โรงเรียนหาดใหญ่วิทยาลัย</span></p>
+            <p>ผมเป็นคนที่มีความตั้งใจในการเรียนสูง โดยเฉพาะในด้านวิชาการที่ต้องใช้การคำนวณและเหตุผล นอกจากนี้ ผมยังมี <span class="highlight">ความรับผิดชอบต่อหน้าที่</span> และให้ความสำคัญกับการทำงานให้สำเร็จลุล่วงตามกำหนดเสมอ</p>
+        </section>
+
+        <section>
+            <h2>ทักษะและความสนใจ</h2>
+            <p>นอกเหนือจากเรื่องการเรียนแล้ว ผมชื่นชอบการออกกำลังกายและทำกิจกรรมร่วมกับผู้อื่น</p>
+            <div class="skill-tag">⚽ กีฬาฟุตบอล</div>
+            <p style="margin-top: 15px; font-size: 0.95rem;">การเล่นฟุตบอลช่วยให้ผมได้ฝึกทักษะการทำงานเป็นทีม การวางแผน และความอดทน</p>
+        </section>
+
+        <section>
+            <h2>ข้อมูลติดต่อ</h2>
+            <div class="contact-info">
+                <span>📱 Instagram:</span>
+                <a href="https://www.instagram.com/azurxli8t" target="_blank">azurxli8t</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2024 Yanawut Marnputeh - Student Profile
+    </footer>
+
+</body>
+</html>
